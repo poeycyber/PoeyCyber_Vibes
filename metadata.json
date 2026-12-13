@@ -1,0 +1,6 @@
+{
+  "name": "VoxelCraft",
+  "description": "Game sandbox voxel 3D bergaya Minecraft dengan generasi dunia prosedural, penambangan, pembangunan blok, siklus siang-malam, dan fisika orang pertama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
